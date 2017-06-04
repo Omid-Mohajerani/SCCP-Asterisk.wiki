@@ -1,7 +1,7 @@
 ### **How to Use Cisco Phones in Asterisk using SCCP protocol.**
 
 
-* How to install Chan-SCCP in Asterisk?
+* [How to install Chan-SCCP in Asterisk?](https://github.com/Omid-Mohajerani/SCCP-Asterisk/wiki/Installing-CHAN-SCCP-in-Asterisk)
 * How to Install and Configure DHCP server in Centos 6.9 and enabling TFTP option? 
 * How to Configure TFTP in Centos? 
 
