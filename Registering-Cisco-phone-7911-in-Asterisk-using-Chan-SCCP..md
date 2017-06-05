@@ -1,4 +1,4 @@
- 1 - [Install Chan-SCCP in asterisk.](https://github.com/Omid-Mohajerani/SCCP-Asterisk/wiki/Installing-CHAN-SCCP-in-Asterisk) 
+ 1 - [Installing Chan-SCCP in asterisk.](https://github.com/Omid-Mohajerani/SCCP-Asterisk/wiki/Installing-CHAN-SCCP-in-Asterisk) 
 
  2 - [Run DHCP Server and set TFTP option.](https://github.com/Omid-Mohajerani/SCCP-Asterisk/wiki/DHCP-Server-in-CENTOS-6---TFTP-option)
 
