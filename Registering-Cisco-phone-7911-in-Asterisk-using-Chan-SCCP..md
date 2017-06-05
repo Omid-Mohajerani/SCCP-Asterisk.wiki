@@ -9,7 +9,12 @@
     wget -c https://github.com/Omid-Mohajerani/SCCP-Asterisk/blob/master/7911.tar.gz?raw=true
     tar -xvf 7911.tar.gz -C /var/lib/tftboot/
 
-  **5 - define sccp device in /etc/asterisk/sccp_hardware.conf**
+ **5 - Reboot Cisco Phone.Press # while rebooting and then press "123456789*0#". It will load SCCP firmware.**
+
+![CP 7911 Firmware Loading](https://raw.githubusercontent.com/Omid-Mohajerani/SCCP-Asterisk/master/7911.jpg)
+
+
+  **6 - define sccp device in /etc/asterisk/sccp_hardware.conf**
 
     [SEPB8BEBF9CC757]
     description = CP7911
@@ -40,7 +45,7 @@
     setvar=testvar=value
     cfwdall = on
 
- **6 - Define extension in sccp_extensions.conf**
+ **7 - Define extension in sccp_extensions.conf**
 
     [8016]
     id = 1002
