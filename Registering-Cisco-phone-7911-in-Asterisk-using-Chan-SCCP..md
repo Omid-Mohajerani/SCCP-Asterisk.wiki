@@ -11,7 +11,7 @@
 
  **5 - Reboot Cisco Phone.Press # while rebooting and then press "123456789*0#". It will load SCCP firmware.**
 
-![CP 7911 Firmware Loading](https://raw.githubusercontent.com/Omid-Mohajerani/SCCP-Asterisk/master/7911.jpg)
+![CP 7911 Firmware Loading](https://raw.githubusercontent.com/Omid-Mohajerani/SCCP-Asterisk/master/img/7911.jpg)
 
 
   **6 - define sccp device in /etc/asterisk/sccp_hardware.conf**
