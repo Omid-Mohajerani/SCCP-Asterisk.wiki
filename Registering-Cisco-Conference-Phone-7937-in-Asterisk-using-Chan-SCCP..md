@@ -13,26 +13,37 @@
 
   **6 - define sccp device in /etc/asterisk/sccp_hardware.conf**
 
-    [SEP0004f2e1b1f4]
-    description = Meeting Room 1
-    addon = 7914
-    devicetype = 7937
+    [SEP0021A084DCC3]
+    description = Omid Mohajerani
+    devicetype = 7960
     park = off
-    button = line, 8016                                     
-    cfwdall = off
+    button = speeddial,Helpdesk, 98112		 		; Add SpeedDial to Helpdesk (without hint)
+    button = line, 98021
+    button= feature,Private Call,privacy,callpresent		;set channel variable SKINNY_PRIVATE to 1 if 
+    feature is enabled
+    button= feature,DND Busy,DND,busy				;set dnd status to busy
+    button= feature,DND Silent,DND,silent				;set dnd status to silent
+    button= feature,Record calls,monitor				;record calls using automon (asterisk >= 
+    1.6 only)
+    button= feature,call forward to *54,cfwdAll,*54			;forward all calls to *54
+    button = speeddial,Phone 1 Line 1, 98011, 98011@hints
+    button = speeddial,Phone 1 Line 2, 98012, 98012@hints
     type = device
     keepalive = 60
+    ;tzoffset = +2
     transfer = on
     park = on
     cfwdall = off
     cfwdbusy = off
     cfwdnoanswer = off
-    dtmfmode = inband
-    imageversion = apps37sccp.1-4-4-0
+    directed_pickup = on
+    directed_pickupcontext = from-internal-xfer
+    directed_pickupmodeanswer = on
+    imageversion = P00405000700
     deny=0.0.0.0/0.0.0.0
-    permit=192.168.0.0/255.255.255.0
+    permit=192.168.0.10/255.255.255.255
     dndFeature = on
-    nat=off
+    nat=auto
     directrtp=off
     earlyrtp = progress
     private = on
@@ -43,16 +54,16 @@
 
  **7 - Define extension in sccp_extensions.conf**
 
-    [8016]
-    id = 1002
+    [98021]
+    id = 1000
     type = line
     pin = 1234
-    label = Line1
-    description = Line 8016
-    mailbox = 8016
+    label = Phone 2 Line 1
+    description = Line 98021
+    mailbox = 10021
     cid_name = MY CID
-    cid_num = 8016
-    accountcode=8016
+    cid_num = 98021
+    accountcode=79021
     callgroup=1,3-4
     pickupgroup=1,3-5
     context = from-internal-xfer
